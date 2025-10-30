@@ -3,7 +3,7 @@
 **Autora:** Larisa Hinojosa  
 **Institución:** TecNM – Doctorado en Administración  
 **ORCID:** 0009-0008-3513-8890  
-**Fecha:** {{date:YYYY-MM-DD}}  
+**Fecha:** 2025-10-29  
 **Licencia:** CC BY-NC-SA 4.0  
 **Versión:** 0.1  
 **Repositorio:** [por agregar enlace OSF o Zenodo]
