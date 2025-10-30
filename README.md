@@ -6,7 +6,7 @@
 **Fecha:** 2025-10-29  
 **Licencia:** CC BY-NC-SA 4.0  
 **Versión:** 0.1  
-**Repositorio:** [por agregar enlace OSF o Zenodo]
+**Repositorio:** 10.5281/zenodo.17479492
 
 ---
 
